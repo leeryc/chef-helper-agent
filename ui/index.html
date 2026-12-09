@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>私厨管家</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div class="stage">
+    <section class="shell" aria-label="私厨管家">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">厨</span>
+          <div>
+            <h1>私厨管家</h1>
+            <p class="brand-sub">午餐 · 晚餐</p>
+          </div>
+        </div>
+        <button type="button" id="new-chat" class="new-chat">新建聊天</button>
+        <p class="history-label" id="history-label">历史记录</p>
+        <ul id="history" class="history" aria-labelledby="history-label"></ul>
+      </aside>
+
+      <div class="main">
+        <header class="topbar">
+          <div class="topbar-titles">
+            <p class="kicker">今日菜单</p>
+            <h2 id="chat-title">新的对话</h2>
+          </div>
+          <span id="mode" class="mode"></span>
+        </header>
+
+        <div id="transcript" class="transcript" role="log" aria-label="聊天记录"></div>
+
+        <form id="composer" class="composer">
+          <div id="preview" class="preview" hidden>
+            <img id="preview-img" alt="待发送的图片">
+            <button type="button" id="preview-remove">移除</button>
+          </div>
+          <p id="notice" class="notice" hidden></p>
+          <div class="composer-row">
+            <button type="button" id="pick-image" class="pick" aria-label="上传本地图片">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"></rect>
+                <circle cx="9" cy="10" r="1.5" fill="currentColor"></circle>
+                <path d="M7 16.5l3.4-3.3a1 1 0 0 1 1.4 0L16.5 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+            </button>
+            <input id="image-input" class="file-input" type="file" accept="image/*" aria-label="上传本地图片">
+            <textarea id="draft" rows="1" placeholder="说说冰箱里有什么，或上传食材照片" autocomplete="off"></textarea>
+            <button type="submit" id="send" class="send" aria-label="发送" disabled>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                <path fill="currentColor" d="M3.2 11.1 19.6 3.8c.8-.4 1.6.4 1.2 1.2l-7.3 16.4c-.3.8-1.5.7-1.7-.1l-1.9-6.2-6.2-1.9c-.8-.2-.9-1.4-.1-1.7Z"></path>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

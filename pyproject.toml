@@ -1,0 +1,25 @@
+[project]
+name = "chef-helper-agent"
+version = "0.1.0"
+description = "Chef Helper Agent - 私厨管家智能体"
+readme = "README.md"
+authors = [
+    { name = "liuqsu", email = "liuqsu@163.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.5.2",
+    "langchain-deepseek>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "langgraph-checkpoint-sqlite>=3.1.3",
+    "openai==3.59.0",
+    "path>=17.1.1",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+chef-helper-agent = "chef_helper_agent.agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
